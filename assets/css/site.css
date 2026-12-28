@@ -87,9 +87,8 @@ h1, h2, h3 { font-family: var(--display); margin: 0; }
 
 .portrait { margin: 0; position: relative; }
 .portrait img {
-  width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 30%;
+  width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 20%;
   border-radius: 150px 150px 14px 14px;
-  filter: saturate(0.9);
 }
 .portrait::after {
   content: ""; position: absolute; inset: 14px -14px -14px 14px;
